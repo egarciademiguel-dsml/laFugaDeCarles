@@ -4,6 +4,11 @@ A small puzzle game: guide Carles 🦊 from the top of the board to the **last r
 avoiding the hidden monsters 👾. You have **3 lives** — step on a monster and you lose
 one and get sent back to the start.
 
+**▶️ Play online (no install):** https://egarciademiguel-dsml.github.io/laFugaDeCarles/
+— runs the Streamlit version entirely in your browser via WebAssembly
+([stlite](https://github.com/whitphx/stlite)), hosted on GitHub Pages. First load takes
+~30 s while the Python runtime downloads.
+
 ## The entry row
 
 Above the board there's an **entry row "outside" the game**. You start in the **middle**
