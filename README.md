@@ -62,7 +62,18 @@ On this machine, using the Anaconda interpreter:
 & "C:\Users\Usuario\anaconda3\python.exe" game_gui.py
 ```
 
-### 3. From source — terminal version
+### 3. In the browser — Streamlit version
+A web UI that reuses the same engine. Install the dependency and run:
+
+```bash
+pip install -r requirements.txt
+streamlit run streamlit_app.py
+```
+
+It opens at http://localhost:8501. Slide with the **⬅️ ➡️** buttons, drop in with **⬇️**,
+and use **🔄 New Game** to restart. (Streamlit is mouse/touch driven — no keyboard keys.)
+
+### 4. From source — terminal version
 The original text-based version, played in the console:
 
 ```bash
@@ -71,11 +82,12 @@ python main.py
 
 ## Project layout
 
-| File          | Purpose                                                        |
-|---------------|----------------------------------------------------------------|
-| `main.py`     | Game engine (board rules, layout, move logic) + terminal play |
-| `game_gui.py` | Tkinter graphical front-end that reuses the engine            |
-| `icon.ico`    | Application icon                                               |
+| File               | Purpose                                                        |
+|--------------------|----------------------------------------------------------------|
+| `main.py`          | Game engine (board rules, layout, move logic) + terminal play |
+| `game_gui.py`      | Tkinter desktop front-end that reuses the engine              |
+| `streamlit_app.py` | Streamlit web front-end that reuses the engine                |
+| `icon.ico`         | Application icon                                               |
 
 ## Rebuilding the .exe
 

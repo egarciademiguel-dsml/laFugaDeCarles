@@ -1,0 +1,8 @@
+# Web (Streamlit) version — `streamlit run streamlit_app.py`
+streamlit>=1.30
+
+# Building the standalone desktop .exe (install.ps1) — optional
+# pyinstaller>=6.0
+
+# Regenerating icon.ico — optional (icon.ico is already committed)
+# pillow>=10.0
